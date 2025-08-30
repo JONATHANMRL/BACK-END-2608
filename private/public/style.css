@@ -1,0 +1,8 @@
+h1{
+    color: darkorange;
+}
+.productos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:0.5em;
+}

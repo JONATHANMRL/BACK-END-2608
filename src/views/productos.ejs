@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">inicio</a>
+      <a href="/productos">producto</a>
+    </nav>
+  </header>
+
+  <h1>Productos</h1>
+
+  <main>
+    <section class="products">
+      <% if (Array.isArray(productos) && productos.length) { %>
+        <% productos.forEach((producto) => { %>
+          <article>
+            <h2><%= producto.title %></h2>
+            <p><%= producto.description %></p>
+            <strong>$<%= producto.price %></strong>
+          </article>
+        <% }) %>
+      <% } else { %>
+        <p>No hay productos.</p>
+      <% } %>
+    </section>
+  </main>
+</body>
+</html>
